@@ -8,9 +8,17 @@ These instructions:
 * only discuss deploying and configuring Kubernetes on Google Cloud Platform.
 * utilize a customized user environment via a Docker image that includes the Earth Engine Python API and additional libraries that are useful for working with geospatial data.
 
+# Prerequisites
+
+* A Google account with access to Google Cloud Platform. [Signup here](https://cloud.google.com/gcp).
+* A Google account with access to Earth Engine. [Signup here](https://signup.earthengine.google.com/).
+* A GitHub account. [Signup here](https://github.com/join).
+
 # Setup
 
 ## Google Cloud Platform (GCP) Setup
+
+
 
 ### Create a GCP Project
 
@@ -67,7 +75,13 @@ Follow these instructions: http://zero-to-jupyterhub.readthedocs.io/en/latest/tu
 
 Follow these instructions: http://zero-to-jupyterhub.readthedocs.io/en/latest/turn-off.html#google-cloud-platform
 
+# References
 
+* Zero to JupyterHub ([Docs](http://zero-to-jupyterhub.readthedocs.io), [GitHub](https://github.com/jupyterhub/zero-to-jupyterhub-k8s))
+* JupyterHub ([Docs](https://jupyterhub.readthedocs.io/en/stable/), [GitHub](https://github.com/jupyterhub/jupyterhub))
+* JupyterLab ([Docs](http://jupyterlab.readthedocs.io/en/stable/), [GitHub](https://github.com/jupyterlab/jupyterlab))
+* Earth Engine Python API ([Docs](https://developers.google.com/earth-engine/), [GitHub](https://github.com/google/earthengine-api))
+* GEE Community - Jupyter Contributions ([GitHub](https://github.com/gee-community/ee-jupyter-contrib))
 
 
 
