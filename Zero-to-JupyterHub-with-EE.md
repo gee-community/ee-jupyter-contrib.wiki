@@ -2,9 +2,11 @@
 
 The goal of this page is to provide guidance on standing up a JupyterHub server for Earth Engine developers who use the Python API. Potential use cases for such a server are for supporting a small research group or for teaching a workshop.
 
-These instructions are largely based on the [Zero To JupyterHub](http://zero-to-jupyterhub.readthedocs.io/en/latest/) tutorial that is maintained by the [Jupyter](http://jupyter.org/) project team, with the following customizations:
-* The instructions only discuss deploying and configuring Kubernetes on Google Cloud Platform.
-* The instructions created a customized user environment via a Docker image that includes the Earth Engine Python API and additional libraries that are useful for working with geospatial data.
+These instructions largely just refer to relevant sections of the comprehensive [Zero To JupyterHub](http://zero-to-jupyterhub.readthedocs.io/en/latest/) tutorial that is maintained by the [Jupyter](http://jupyter.org/) project team, and anyone setting up a JupyterHub should read that tutorial first. 
+
+These instructions:
+* only discuss deploying and configuring Kubernetes on Google Cloud Platform.
+* utilize a customized user environment via a Docker image that includes the Earth Engine Python API and additional libraries that are useful for working with geospatial data.
 
 # Setup
 
